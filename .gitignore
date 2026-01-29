@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+.env
+alerts/images/
+alerts/*.json
+*.pt
+videos/
