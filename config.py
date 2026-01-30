@@ -1,5 +1,5 @@
 # config.py
-MODEL_PATH = "models/knives_best3.pt"
+MODEL_PATH = "checkpoint_best_4.pth"
 CONFIDENCE_THRESHOLD = 0.4
 
 # For YOLO model

@@ -57,7 +57,7 @@ class SSDWeaponDetector:
         )
 
         # 2. Load the Checkpoint
-        checkpoint = torch.load(config.MODEL_PATH, map_location="cpu")
+        checkpoint = torch.load(config.MODEL_PATH, map_location="cpu", weights_only=True)
         self.model.load_state_dict(checkpoint["model_state"])
         self.model.eval()
 

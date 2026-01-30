@@ -6,11 +6,11 @@ import os
 from fastapi.responses import JSONResponse
 from alerts import trigger_alert
 import random
-from detector import WeaponDetector
+from detector import WeaponDetector, SSDWeaponDetector
 import cv2
 
 from camera import Camera
-detector = WeaponDetector()
+detector = SSDWeaponDetector()
 
 from fastapi.staticfiles import StaticFiles
 app = FastAPI()

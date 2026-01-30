@@ -5,3 +5,4 @@ alerts/images/
 alerts/*.json
 *.pt
 videos/
+*.pth
