@@ -4,7 +4,7 @@ import config
 
 import torch
 from model import SSDModel
-from new_backbone import ResNet50Backbone
+from backbone import ResNet50Backbone
 from anchors import build_all_anchors
 from torchvision.ops import nms
 import numpy as np
