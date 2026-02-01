@@ -1,0 +1,157 @@
+🛡️ Smart Weapon Surveillance System
+
+A real-time weapon detection and surveillance dashboard built using FastAPI, OpenCV, and Deep Learning (YOLO / SSD).
+The system monitors multiple camera feeds, detects weapons, and generates alerts with snapshots and metadata.
+
+📌 Features
+
+🎥 Live Camera Streaming (Webcam + Video files)
+
+🤖 Weapon Detection using Deep Learning
+
+YOLO (for fast testing)
+
+SSD + ResNet50 (custom trained model)
+
+🚨 Automatic Alert Generation
+
+Saves snapshot images
+
+Logs alerts in JSON format
+
+📊 Web Dashboard
+
+Live video feeds
+
+Weapon alerts table
+
+Red highlight for weapon detections
+
+🔁 Real-time Updates (no page refresh)
+
+🧩 Modular Design
+
+Models can be changed using config.py without touching core logic
+
+🏗️ Tech Stack
+Backend
+
+FastAPI – API framework & video streaming
+
+Python
+
+OpenCV – Camera & image processing
+
+Deep Learning
+
+YOLO (Ultralytics) – Object detection (testing)
+
+SSD + ResNet50 – Custom-trained weapon detection model
+
+PyTorch
+
+Frontend
+
+HTML
+
+CSS
+
+JavaScript
+
+Jinja2 – Template rendering
+
+📂 Project Structure
+weapon-surveillance/
+│
+├── app.py                 # FastAPI main app
+├── detector.py            # YOLO & SSD detection logic
+├── camera.py              # Camera/video handling
+├── alerts.py              # Alert saving logic
+├── config.py              # Model paths & configuration
+│
+├── templates/
+│   └── index.html         # Dashboard HTML
+│
+├── static/
+│   └── style.css          # Dashboard CSS
+│
+├── alerts/
+│   ├── alerts.json        # Saved alert metadata
+│   └── images/            # Snapshot images
+│
+├── models/
+│   └── checkpoint_best_4.pth   # Trained SSD model
+│
+└── README.md
+
+⚙️ Configuration (config.py)
+
+You can change models without modifying code:
+
+MODEL_PATH = "models/checkpoint_best_4.pth"
+CONFIDENCE_THRESHOLD = 0.4
+
+# YOLO
+WEAPON_CLASSES = ["knife", "gun"]
+
+# SSD
+NUM_CLASSES = 4
+VALID_CLASSES = {
+    1: "knife",
+    2: "pistol",
+    3: "rifle",
+    4: "shotgun"
+}
+
+🚀 How to Run
+1️⃣ Install Dependencies
+pip install fastapi uvicorn opencv-python torch torchvision ultralytics
+
+2️⃣ Start Server
+uvicorn app:app --reload
+
+3️⃣ Open Browser
+http://127.0.0.1:8000
+
+🔄 System Workflow
+
+Camera/video provides frames
+
+Every Nth frame is passed to detection model
+
+If weapon detected:
+
+Snapshot saved
+
+Alert logged in JSON
+
+Dashboard updates automatically
+
+Weapon alerts highlighted in red
+
+📸 Alert Format (JSON)
+{
+  "camera_id": 0,
+  "weapon_type": "knife",
+  "confidence": 0.82,
+  "time": "2026-02-01 14:23:10",
+  "image_path": "alerts/images/cam0_20260201_142310.jpg"
+}
+
+🎯 Use Cases
+
+Smart surveillance systems
+
+Public safety monitoring
+
+Campus / mall / station security
+
+AI-based threat detection research
+
+⚠️ Limitations
+
+Performance depends on model training quality
+
+SSD model detects only trained classes
+
+Not optimized for large-scale deployment yet
