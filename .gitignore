@@ -1,8 +1,12 @@
 __pycache__/
 *.pyc
-.env
+.vscode/
+models/
+ssd_resnet50/
 alerts/images/
-alerts/*.json
-*.pt
 videos/
 *.pth
+*.pt
+*.pth.tar
+.env
+.DS_Store

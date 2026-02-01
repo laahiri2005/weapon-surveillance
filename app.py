@@ -10,11 +10,17 @@ from detector import WeaponDetector, SSDWeaponDetector
 import cv2
 
 from camera import Camera
+
+
 detector = SSDWeaponDetector()
 
 from fastapi.staticfiles import StaticFiles
 app = FastAPI()
-app.mount("/alerts", StaticFiles(directory="alerts"), name="alerts")
+app.mount("/media", StaticFiles(directory="alerts"), name="media")
+
+from fastapi.staticfiles import StaticFiles
+
+app.mount("/static", StaticFiles(directory="static"), name="static")
 
 templates = Jinja2Templates(directory="templates")
 

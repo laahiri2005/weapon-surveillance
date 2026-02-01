@@ -2,44 +2,64 @@
 <html>
 <head>
     <title>Smart Weapon Surveillance</title>
-    <script>
-        async function loadAlerts() {
-            const res = await fetch("/alerts");
-            const alerts = await res.json();
+    <link rel="stylesheet" href="/static/style.css">
 
-            let table = document.getElementById("alerts-table");
-            table.innerHTML = "";
+ <script>
+    async function loadAlerts() {
+        const res = await fetch("/alerts");
+        const alerts = await res.json();
 
-            alerts.reverse().forEach(a => {
-                let row = `
-                <tr>
-                    <td>${a.camera_id}</td>
-                    <td>${a.weapon_type}</td>
-                    <td>${a.confidence}</td>
-                    <td>${a.time}</td>
-                    <td>
-                        <img src="${a.image_path}" width="120">
-                    </td>
-                </tr>`;
-                table.innerHTML += row;
-            });
-        }
+        let table = document.getElementById("alerts-table");
+        table.innerHTML = "";
 
-        setInterval(loadAlerts, 3000);
-    </script>
+        const WEAPONS = ["knife", "pistol", "rifle", "shotgun"];
+
+        alerts.reverse().forEach(a => {
+            let isWeapon = a.weapon_type && WEAPONS.includes(a.weapon_type.toLowerCase());
+            let rowClass = isWeapon ? "alert" : "normal";
+
+            let row = `
+            <tr class="${rowClass}">
+                <td>${a.camera_id}</td>
+                <td>${a.weapon_type || "None"}</td>
+                <td>${a.confidence ? a.confidence.toFixed(2) : "-"}</td>
+                <td>${a.time}</td>
+                <td>
+                   <img class="snapshot" src="/media/${a.image_path.split('/').pop()}">
+
+                </td>
+            </tr>`;
+            table.innerHTML += row;
+        });
+    }
+
+    setInterval(loadAlerts, 3000);
+</script>
+
+
 </head>
 
 <body onload="loadAlerts()">
 
-<h2>Live Camera Feeds</h2>
-<img src="/video/0" width="45%">
-<img src="/video/1" width="45%">
+<h2>🎥 Live Camera Feeds</h2>
+
+<div class="camera-container">
+    <div class="camera-box">
+        <h3>Camera 0</h3>
+        <img src="/video/0">
+    </div>
+
+    <div class="camera-box">
+        <h3>Camera 1</h3>
+        <img src="/video/1">
+    </div>
+</div>
 
 <hr>
 
-<h2>Weapon Detection Alerts</h2>
+<h2>🚨 Weapon Detection Alerts</h2>
 
-<table border="1" cellpadding="8">
+<table>
     <thead>
         <tr>
             <th>Camera</th>

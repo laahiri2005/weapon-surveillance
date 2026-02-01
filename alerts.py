@@ -29,7 +29,8 @@ def trigger_alert(camera_id, frame, weapon_type, confidence):
         "weapon_type": weapon_type,
         "confidence": confidence,
         "time": time_str,
-        "image_path": image_path
+       "image_path": "/media/images/" + image_name
+
     }
 
     # Load existing alerts

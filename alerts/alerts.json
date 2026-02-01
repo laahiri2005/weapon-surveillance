@@ -1,0 +1,135 @@
+[
+    {
+        "camera_id": 0,
+        "weapon_type": "knife",
+        "confidence": 0.4016885757446289,
+        "time": "2026-02-01 21:18:31",
+        "image_path": "/media/images/cam0_20260201_211831.jpg"
+    },
+    {
+        "camera_id": 0,
+        "weapon_type": "pistol",
+        "confidence": 0.4294857382774353,
+        "time": "2026-02-01 21:18:37",
+        "image_path": "/media/images/cam0_20260201_211837.jpg"
+    },
+    {
+        "camera_id": 0,
+        "weapon_type": "knife",
+        "confidence": 0.4304704964160919,
+        "time": "2026-02-01 21:18:42",
+        "image_path": "/media/images/cam0_20260201_211842.jpg"
+    },
+    {
+        "camera_id": 0,
+        "weapon_type": "rifle",
+        "confidence": 0.4026773273944855,
+        "time": "2026-02-01 21:22:25",
+        "image_path": "/media/images/cam0_20260201_212225.jpg"
+    },
+    {
+        "camera_id": 0,
+        "weapon_type": "pistol",
+        "confidence": 0.542801558971405,
+        "time": "2026-02-01 21:22:29",
+        "image_path": "/media/images/cam0_20260201_212229.jpg"
+    },
+    {
+        "camera_id": 0,
+        "weapon_type": "pistol",
+        "confidence": 0.4042084217071533,
+        "time": "2026-02-01 21:22:29",
+        "image_path": "/media/images/cam0_20260201_212229.jpg"
+    },
+    {
+        "camera_id": 0,
+        "weapon_type": "pistol",
+        "confidence": 0.4564168155193329,
+        "time": "2026-02-01 21:22:31",
+        "image_path": "/media/images/cam0_20260201_212231.jpg"
+    },
+    {
+        "camera_id": 0,
+        "weapon_type": "rifle",
+        "confidence": 0.40515559911727905,
+        "time": "2026-02-01 21:22:31",
+        "image_path": "/media/images/cam0_20260201_212231.jpg"
+    },
+    {
+        "camera_id": 0,
+        "weapon_type": "pistol",
+        "confidence": 0.45482033491134644,
+        "time": "2026-02-01 21:22:34",
+        "image_path": "/media/images/cam0_20260201_212234.jpg"
+    },
+    {
+        "camera_id": 0,
+        "weapon_type": "pistol",
+        "confidence": 0.4657454192638397,
+        "time": "2026-02-01 21:22:35",
+        "image_path": "/media/images/cam0_20260201_212235.jpg"
+    },
+    {
+        "camera_id": 0,
+        "weapon_type": "pistol",
+        "confidence": 0.45550620555877686,
+        "time": "2026-02-01 21:22:35",
+        "image_path": "/media/images/cam0_20260201_212235.jpg"
+    },
+    {
+        "camera_id": 0,
+        "weapon_type": "pistol",
+        "confidence": 0.48106831312179565,
+        "time": "2026-02-01 21:22:36",
+        "image_path": "/media/images/cam0_20260201_212236.jpg"
+    },
+    {
+        "camera_id": 0,
+        "weapon_type": "pistol",
+        "confidence": 0.44018664956092834,
+        "time": "2026-02-01 21:22:36",
+        "image_path": "/media/images/cam0_20260201_212236.jpg"
+    },
+    {
+        "camera_id": 0,
+        "weapon_type": "pistol",
+        "confidence": 0.46227598190307617,
+        "time": "2026-02-01 21:22:38",
+        "image_path": "/media/images/cam0_20260201_212238.jpg"
+    },
+    {
+        "camera_id": 0,
+        "weapon_type": "pistol",
+        "confidence": 0.4095049202442169,
+        "time": "2026-02-01 21:22:38",
+        "image_path": "/media/images/cam0_20260201_212238.jpg"
+    },
+    {
+        "camera_id": 0,
+        "weapon_type": "knife",
+        "confidence": 0.40536296367645264,
+        "time": "2026-02-01 21:22:47",
+        "image_path": "/media/images/cam0_20260201_212247.jpg"
+    },
+    {
+        "camera_id": 0,
+        "weapon_type": "knife",
+        "confidence": 0.4410873353481293,
+        "time": "2026-02-01 21:22:49",
+        "image_path": "/media/images/cam0_20260201_212249.jpg"
+    },
+    {
+        "camera_id": 0,
+        "weapon_type": "knife",
+        "confidence": 0.41159823536872864,
+        "time": "2026-02-01 21:22:57",
+        "image_path": "/media/images/cam0_20260201_212257.jpg"
+    },
+    {
+        "camera_id": 0,
+        "weapon_type": "knife",
+        "confidence": 0.4234851896762848,
+        "time": "2026-02-01 21:23:02",
+        "image_path": "/media/images/cam0_20260201_212302.jpg"
+    }
+]
