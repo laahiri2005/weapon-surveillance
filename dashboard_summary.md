@@ -31,15 +31,15 @@ This is a small FastAPI web UI for live weapon detection. It displays MJPEG vide
 
 1. Install dependencies:
 
-```bash
-python -m pip install -r requirements.txt
-```
+    ```bash
+    python -m pip install -r requirements.txt
+    ```
 
 2. Start the app with Uvicorn:
 
-```bash
-uvicorn app:app --reload --host 0.0.0.0 --port 8000
-```
+    ```bash
+    uvicorn app:app --reload --host 0.0.0.0 --port 8000
+    ```
 
 3. Open the dashboard at `http://localhost:8000/`.
 
